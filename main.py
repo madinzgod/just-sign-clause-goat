@@ -1,4 +1,8 @@
-"""One Line: The Worst Advice You Ever Actually Followed, v1.
+"""One Line: The Worst Advice You Ever Actually Followed, v2.
+
+Escalation over v1: the goat is no longer just named for the
+fine print, he is the only party who read it — a second turn
+that makes the narrator the least careful signer in the room.
 
 The saturated field runs on "fake it till you make it", winged
 wedding toasts, and plumber-versus-YouTube. This entry takes the
@@ -14,7 +18,8 @@ import os
 # is the paperwork joke itself.
 TEXT = (
     "\"Just sign, don't read, it's standard\" — I now co-own "
-    "a haunted lighthouse with a goat named Clause."
+    "a haunted lighthouse with a goat named Clause. "
+    "Clause read it."
 )
 
 
