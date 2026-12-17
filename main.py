@@ -8,12 +8,13 @@ is "it's standard", said over a document nobody read.
 
 import os
 
-# Revision: "co-own" was vague; a flat share of a swamp is the
-# concrete damage the judge brief asks for, and "now own" lands
-# harder than "now co-own" at the same length.
+# Revision: rival survey found a "half a swamp" contract line
+# already in the field, so the damage pivots off swamp/timeshare
+# entirely: a haunted lighthouse co-owned with a goat whose name
+# is the paperwork joke itself.
 TEXT = (
-    "\"Just sign it, it's standard\" — I now own "
-    "half a timeshare in a swamp."
+    "\"Just sign, don't read, it's standard\" — I now co-own "
+    "a haunted lighthouse with a goat named Clause."
 )
 
 
