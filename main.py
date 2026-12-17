@@ -1,9 +1,8 @@
-"""One Line: The Worst Advice You Ever Actually Followed, v5.
+"""One Line: The Worst Advice You Ever Actually Followed, v6.
 
-Escalation over v4: endorsement alone cost the narrator
-nothing, so v5 makes the signature financial too — co-signed
-campaign debts — while keeping the worried, winning goat.
-"it's standard" is cut to fit; the advice still reads whole.
+Escalation over v5: Clause read it twice. One extra word turns
+the goat from careful into alarmed — he went back to check —
+and "named" is cut so the line stays inside the cap.
 
 The saturated field runs on "fake it till you make it", winged
 wedding toasts, and plumber-versus-YouTube. This entry takes the
@@ -18,9 +17,9 @@ import os
 # entirely: a haunted lighthouse co-owned with a goat whose name
 # is the paperwork joke itself.
 TEXT = (
-    "\"Just sign, don't read\" — I endorsed a goat named "
-    "Clause for mayor and co-signed his debts. "
-    "Clause read it. He's worried. He's winning."
+    "\"Just sign, don't read\" — I endorsed a goat, Clause, "
+    "for mayor and co-signed his debts. Clause read it "
+    "twice. He's worried. He's winning."
 )
 
 
