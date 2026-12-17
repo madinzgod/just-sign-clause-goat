@@ -1,8 +1,9 @@
-"""One Line: The Worst Advice You Ever Actually Followed, v3.
+"""One Line: The Worst Advice You Ever Actually Followed, v4.
 
-Escalation over v2: Clause read it was the turn; v3 gives the
-goat a verdict. A worried goat is funnier than a literate one,
-and the two short sentences set the rhythm the judge rewards.
+Escalation over v3: the damage stops being property and becomes
+public. The unread signature endorsed the goat for mayor, and
+the last turn — he is winning — makes the narrator's mistake
+everyone's problem, which is a bigger laugh than a lighthouse.
 
 The saturated field runs on "fake it till you make it", winged
 wedding toasts, and plumber-versus-YouTube. This entry takes the
@@ -17,9 +18,9 @@ import os
 # entirely: a haunted lighthouse co-owned with a goat whose name
 # is the paperwork joke itself.
 TEXT = (
-    "\"Just sign, don't read, it's standard\" — I now co-own "
-    "a haunted lighthouse with a goat named Clause. "
-    "Clause read it. He's worried."
+    "\"Just sign, don't read, it's standard\" — I endorsed "
+    "a goat named Clause for mayor. Clause read it. "
+    "He's worried. He's also winning."
 )
 
 
