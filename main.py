@@ -1,25 +1,28 @@
-"""One Line: The Worst Advice You Ever Actually Followed, v6.
+"""One Line: The Worst Advice You Ever Actually Followed, v7.
 
-Escalation over v5: Clause read it twice. One extra word turns
-the goat from careful into alarmed — he went back to check —
-and "named" is cut so the line stays inside the cap.
+Escalation over v6: endorsement alone was abstract. Now the
+signature has a job and a bed attached — the narrator works for
+the goat and sleeps where the goat used to. Clause, who read
+the document, ends up mayor; the narrator, who did not, ends
+up staff.
 
 The saturated field runs on "fake it till you make it", winged
-wedding toasts, and plumber-versus-YouTube. This entry takes the
-paperwork angle instead: the most expensive sentence in English
-is "it's standard", said over a document nobody read.
+wedding toasts, and plumber-versus-YouTube. This entry takes
+the paperwork angle instead: one unread signature, compounding
+daily.
 """
 
 import os
 
-# Revision: rival survey found a "half a swamp" contract line
-# already in the field, so the damage pivots off swamp/timeshare
-# entirely: a haunted lighthouse co-owned with a goat whose name
-# is the paperwork joke itself.
+# Revision: mayor + debts were already in v6; the new damage
+# is personal demotion. Treasurer makes the debts his day job
+# and the barn makes the loss physical. "now" is cut — the
+# present tense already lands, and the shorter line hits
+# harder before the reversal: Clause read it, twice.
 TEXT = (
-    "\"Just sign, don't read\" — I endorsed a goat, Clause, "
-    "for mayor and co-signed his debts. Clause read it "
-    "twice. He's worried. He's winning."
+    "\"Just sign, don't read\" — Clause the goat is mayor, "
+    "I'm his treasurer, his debts are mine, and I sleep "
+    "in his barn. He read it twice."
 )
 
 
